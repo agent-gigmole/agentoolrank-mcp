@@ -1,5 +1,7 @@
 # AgentoolRank MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-agent-gigmole-agentoolrank-mcp-39dc497d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-agent-gigmole-agentoolrank-mcp-39dc497d)
+
 [![MCP Badge](https://lobehub.com/badge/mcp/agent-gigmole-agentoolrank-mcp)](https://lobehub.com/mcp/agent-gigmole-agentoolrank-mcp)
 
 Search and compare open-source AI agent tools from your AI assistant, ranked by live GitHub activity.
